@@ -1,0 +1,14 @@
+# add_numbers.rb
+# A script to add two numbers provided by the user
+
+print "Enter the first number: "
+# gets reads the input, chomp removes the newline, to_i converts to integer
+num1 = gets.chomp.to_i 
+
+print "Enter the second number: "
+num2 = gets.chomp.to_i
+
+sum = num1 + num2
+
+# String interpolation using #{} within double quotes
+puts "The sum of #{num1} and #{num2} is #{sum}!"
